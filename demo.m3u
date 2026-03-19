@@ -2,7 +2,13 @@
 
 # ── LIVE TV ──────────────────────────────────────────────────
 #EXTINF:-1 tvg-id="demo-live1" tvg-name="Demo Live Stream" tvg-logo="" group-title="Live TV",Demo Live Stream
-https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-id="demo-live1" tvg-name="Demo Live Stream" tvg-logo="" group-title="Live TV",Demo Live Stream
+https://foxkidstv.be:3369/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="demo-live1" tvg-name="Demo Live Stream" tvg-logo="" group-title="Live TV",Demo Live Stream
+https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8
 
 # ── MOVIES ───────────────────────────────────────────────────
 #EXTINF:-1 tvg-id="bbunny" tvg-name="Big Buck Bunny" tvg-logo="" group-title="Movies",Big Buck Bunny (Demo)
