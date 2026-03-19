@@ -1,28 +1,25 @@
 #EXTM3U
- 
+
 # ── LIVE TV ──────────────────────────────────────────────────
 #EXTINF:-1 tvg-id="demo-live1" tvg-name="Demo Live Stream" tvg-logo="" group-title="Live TV",Demo Live Stream
 https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
- 
-#EXTINF:-1 tvg-id="demo-live2" tvg-name="Blender Live" tvg-logo="https://www.blender.org/wp-content/uploads/2020/07/blender_icon_256x256.png" group-title="Live TV",Blender Institute Live
-https://video-weaver.lhr05.hls.twitchsvc.net/v1/playlist/demo.m3u8
- 
-# ── MOVIES (VOD) ─────────────────────────────────────────────
-#EXTINF:-1 tvg-id="bbunny" tvg-name="Big Buck Bunny" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Camponotus_flavomarginatus_ant.jpg/100px-Camponotus_flavomarginatus_ant.jpg" group-title="Movies",Big Buck Bunny (Demo)
+
+# ── MOVIES ───────────────────────────────────────────────────
+#EXTINF:-1 tvg-id="bbunny" tvg-name="Big Buck Bunny" tvg-logo="" group-title="Movies",Big Buck Bunny (Demo)
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
- 
+
 #EXTINF:-1 tvg-id="edream" tvg-name="Elephants Dream" tvg-logo="" group-title="Movies",Elephants Dream (Demo)
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
- 
+
 #EXTINF:-1 tvg-id="tsteel" tvg-name="Tears of Steel" tvg-logo="" group-title="Movies",Tears of Steel (Demo)
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
- 
-#EXTINF:-1 tvg-id="subaru" tvg-name="For Bigger Blazes" tvg-logo="" group-title="Movies",For Bigger Blazes (Demo)
+
+#EXTINF:-1 tvg-id="blazes" tvg-name="For Bigger Blazes" tvg-logo="" group-title="Movies",For Bigger Blazes (Demo)
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
- 
+
 # ── TV SHOWS ─────────────────────────────────────────────────
-#EXTINF:-1 tvg-id="ep1" tvg-name="S01E01 - Intro" tvg-logo="" group-title="Demo Series",Demo Series S01E01
+#EXTINF:-1 tvg-id="ep1" tvg-name="Demo Series S01E01" tvg-logo="" group-title="Demo Series",Demo Series S01E01
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4
- 
-#EXTINF:-1 tvg-id="ep2" tvg-name="S01E02 - Continuation" tvg-logo="" group-title="Demo Series",Demo Series S01E02
+
+#EXTINF:-1 tvg-id="ep2" tvg-name="Demo Series S01E02" tvg-logo="" group-title="Demo Series",Demo Series S01E02
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4
